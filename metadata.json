@@ -1,0 +1,7 @@
+{
+  "name": "Siêu App Tạo Prompt Trò Chơi Học Tập (Mr Trần Đông - AI Trainer)",
+  "description": "Ứng dụng hỗ trợ giáo viên tạo các câu lệnh (prompt) cấu trúc cao để thiết kế trò chơi học tập tương tác bằng AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
